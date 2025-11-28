@@ -1,0 +1,63 @@
+.webcam-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #222;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    max-width: 600px;
+    width: 90%;
+}
+
+.webcam-video {
+    width: 100%;
+    max-height: 400px;
+    background: #000;
+    border-radius: 8px;
+}
+
+.webcam-controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.webcam-button {
+    padding: 10px 20px;
+    background-color: #0066cc;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.webcam-button:hover {
+    background-color: #005bb5;
+}
+
+.webcam-button.cancel {
+    background-color: #555;
+}
+
+.webcam-button.cancel:hover {
+    background-color: #666;
+}
+
+.webcam-button.rotate {
+    background-color: #333;
+}
+
+.webcam-button.rotate:hover {
+    background-color: #444;
+}
+
+.webcam-error {
+    color: #ff4444;
+    text-align: center;
+    padding: 20px;
+}

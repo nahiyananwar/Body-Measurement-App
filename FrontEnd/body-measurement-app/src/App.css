@@ -1,0 +1,255 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .main-content {
+        flex-direction: row;
+    }
+
+    .input-section {
+        flex: 1;
+    }
+
+    .output-section {
+        flex: 1.5;
+    }
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.drop-zone {
+    border: 2px dashed #555;
+    border-radius: 8px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.upload-prompt {
+    text-align: center;
+    padding: 20px;
+}
+
+.upload-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.upload-divider {
+    color: #777;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.hidden-input {
+    display: none;
+}
+
+.preview-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.webcam-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2c2c2c;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.webcam-button:hover {
+    background-color: #444;
+}
+
+.height-section {
+    background-color: #222;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.height-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.height-button {
+    padding: 8px 15px;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.height-button.active {
+    background-color: #0066cc;
+}
+
+.height-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.height-input {
+    flex: 1;
+    padding: 8px;
+    background-color: #333;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: white;
+}
+
+.height-input.small {
+    width: 70px;
+    flex: 0 0 auto;
+}
+
+.unit-label {
+    color: #bbb;
+}
+
+.process-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #0066cc;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.process-button.disabled {
+    background-color: #333;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #ff4444;
+    margin-top: 10px;
+}
+
+.output-display {
+    border: 1px solid #444;
+    border-radius: 8px;
+    min-height: 500px;
+    max-height: 800px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a;
+}
+
+.output-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.output-placeholder {
+    color: #777;
+    text-align: center;
+}
+
+.output-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.loading-indicator {
+    text-align: center;
+}
+
+.spinner {
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #ffffff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.measurements-table-container {
+    margin-top: 20px;
+}
+
+.measurements-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+    background-color: #222;
+}
+
+.measurements-table th,
+.measurements-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+.measurements-table th {
+    background-color: #333;
+    font-weight: 600;
+}
+
+.measurements-table tr:last-child td {
+    border-bottom: none;
+}
+
+.measurements-table tr:hover td {
+    background-color: #2a2a2a;
+}
